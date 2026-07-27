@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Approach — Nexease"
+  description="Nexease's four-stage operational framework: Recon, Fortify, Deploy, Sustain — an operational framework, not a sales pitch."
+>
+  <section class="bg-black border-t border-zinc-800 py-24 px-8 md:px-16">
+    <div class="max-w-7xl mx-auto">
+      <div class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-4">[ 02 // Approach ]</div>
+      <h2 class="text-3xl md:text-5xl font-light max-w-2xl leading-tight">
+        An operational framework, <span class="text-zinc-400">not a sales pitch.</span>
+      </h2>
+
+      <div class="mt-20 grid md:grid-cols-4 gap-10 md:gap-6 relative">
+        <div class="hidden md:block absolute top-5 left-0 right-0 h-px bg-zinc-800"></div>
+
+        <div class="relative">
+          <div class="w-10 h-10 rounded-full border border-zinc-700 bg-black flex items-center justify-center font-mono text-sm relative z-10">01</div>
+          <h3 class="mt-6 text-lg font-medium uppercase tracking-wide">Recon</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Full-scope assessment of your attack surface, assets, and existing risk exposure.</p>
+        </div>
+        <div class="relative">
+          <div class="w-10 h-10 rounded-full border border-zinc-700 bg-black flex items-center justify-center font-mono text-sm relative z-10">02</div>
+          <h3 class="mt-6 text-lg font-medium uppercase tracking-wide">Fortify</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Close the gaps we found. Harden systems, patch architecture, enforce controls.</p>
+        </div>
+        <div class="relative">
+          <div class="w-10 h-10 rounded-full border border-zinc-700 bg-black flex items-center justify-center font-mono text-sm relative z-10">03</div>
+          <h3 class="mt-6 text-lg font-medium uppercase tracking-wide">Deploy</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Roll out monitoring, response protocols, and trained defensive measures.</p>
+        </div>
+        <div class="relative">
+          <div class="w-10 h-10 rounded-full border border-zinc-700 bg-black flex items-center justify-center font-mono text-sm relative z-10">04</div>
+          <h3 class="mt-6 text-lg font-medium uppercase tracking-wide">Sustain</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Continuous oversight, threat intelligence, and iteration as the landscape shifts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

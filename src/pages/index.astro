@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Nexease — Cybersecurity Operations"
+  description="Nexease delivers disciplined, high-precision cybersecurity operations — offensive testing, incident response, and managed defense for organizations that can't afford to guess."
+>
+  <!-- Hero Section -->
+  <section class="bg-black text-white min-h-[92vh] flex flex-col justify-between p-8 md:p-16 relative overflow-hidden">
+
+    <!-- Subtle Tactical Grid Overlay Background -->
+    <div class="absolute inset-0 opacity-5 pointer-events-none bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:40px_40px]"></div>
+
+    <!-- Status strip -->
+    <div class="w-full flex justify-end z-10">
+      <div class="flex items-center space-x-2 text-xs font-mono text-zinc-400">
+        <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block animate-pulse"></span>
+        <span>SYSTEMS SECURE // 2026</span>
+      </div>
+    </div>
+
+    <!-- Main Hero Content -->
+    <div class="max-w-4xl my-auto z-10 space-y-8">
+      <div class="inline-flex items-center space-x-2 border border-zinc-700 bg-zinc-900/50 px-3 py-1 text-xs font-mono tracking-wider uppercase text-zinc-400">
+        <span>[ Security Operations for SMBs ]</span>
+      </div>
+
+      <h1 class="text-4xl md:text-7xl font-light tracking-tight leading-none">
+        Enterprise-grade defense.<br>
+        <span class="font-medium text-zinc-400">Built for small business execution.</span>
+      </h1>
+
+      <p class="text-zinc-400 text-lg md:text-xl max-w-xl font-light leading-relaxed">
+        We eliminate the noise and complexity of cybersecurity. Nexease delivers disciplined, high-precision risk mitigation tailored to protect your operations, reputation, and bottom line.
+      </p>
+
+      <div class="pt-4 flex flex-col sm:flex-row gap-4">
+        <a href="/contact" class="bg-white text-black px-8 py-4 text-sm font-semibold tracking-wide uppercase hover:bg-zinc-200 transition-colors text-center">
+          Request Operational Briefing
+        </a>
+        <a href="/services" class="border border-zinc-700 text-white px-8 py-4 text-sm font-semibold tracking-wide uppercase hover:bg-zinc-900 transition-colors text-center">
+          Our Capabilities
+        </a>
+      </div>
+    </div>
+
+    <!-- Footer/Status Bar -->
+    <div class="w-full z-10 flex flex-col md:flex-row justify-between items-start md:items-center text-xs font-mono text-zinc-500 border-t border-zinc-800 pt-6 gap-2">
+      <div>NEXEASE CONSULTING GROUP © ALL RIGHTS RESERVED</div>
+      <div class="flex gap-6">
+        <div>LAT: 50.88° N // LON: 4.70° E</div>
+        <div>CORE_VER: 1.0.4</div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Stats -->
+  <section class="bg-black border-t border-zinc-800">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-3 divide-x-0 sm:divide-x divide-y sm:divide-y-0 divide-zinc-800">
+      <div class="p-10 text-center">
+        <div class="text-3xl md:text-4xl font-light">24/7</div>
+        <div class="text-xs font-mono uppercase tracking-widest text-zinc-500 mt-2">Active Monitoring</div>
+      </div>
+      <div class="p-10 text-center">
+        <div class="text-3xl md:text-4xl font-light text-amber-500">&lt;15min</div>
+        <div class="text-xs font-mono uppercase tracking-widest text-zinc-500 mt-2">Avg. Response Time</div>
+      </div>
+      <div class="p-10 text-center">
+        <div class="text-3xl md:text-4xl font-light">Zero</div>
+        <div class="text-xs font-mono uppercase tracking-widest text-zinc-500 mt-2">Tolerance for Compromise</div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

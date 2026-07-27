@@ -1,0 +1,21 @@
+---
+const links = [
+  { href: '/services', label: 'Capabilities' },
+  { href: '/approach', label: 'Approach' },
+  { href: '/about', label: 'Who We Are' },
+  { href: '/contact', label: 'Contact' },
+];
+
+const year = new Date().getFullYear();
+---
+
+<footer class="bg-black text-zinc-500 border-t border-zinc-800 py-8 px-8 md:px-16">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-4 text-xs font-mono uppercase tracking-widest">
+    <div>NEXEASE CONSULTING GROUP &copy; {year} ALL RIGHTS RESERVED</div>
+    <div class="flex gap-6">
+      {links.map((link) => (
+        <a href={link.href} class="hover:text-white transition-colors">{link.label}</a>
+      ))}
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexease — Cybersecurity Operations</title>
+<meta name="description" content="Nexease delivers disciplined, high-precision cybersecurity operations — offensive testing, incident response, and managed defense for organizations that can't afford to guess.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='black'/%3E%3Cg transform='translate(16,16) rotate(45)'%3E%3Crect x='-7' y='-7' width='14' height='14' fill='none' stroke='white' stroke-width='2'/%3E%3Crect x='-2' y='-2' width='4' height='4' fill='white'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
+        },
+      },
+    },
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  ::selection { background: white; color: black; }
+</style>
+</head>
+<body class="bg-black text-white font-sans">
+
+<!-- Nav -->
+<nav class="sticky top-0 z-50 bg-black/95 backdrop-blur border-b border-zinc-800">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-8 md:px-16 py-5">
+    <a href="#top" class="flex items-center space-x-3">
+      <div class="w-5 h-5 border-2 border-white rotate-45 flex items-center justify-center shrink-0">
+        <div class="w-1.5 h-1.5 bg-white"></div>
+      </div>
+      <span class="text-lg font-bold tracking-widest uppercase">Nexease</span>
+    </a>
+    <div class="hidden md:flex items-center gap-10 text-xs font-mono uppercase tracking-widest text-zinc-400">
+      <a href="#capabilities" class="hover:text-white transition-colors">Capabilities</a>
+      <a href="#approach" class="hover:text-white transition-colors">Approach</a>
+      <a href="#mission" class="hover:text-white transition-colors">Who We Are</a>
+      <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+    </div>
+    <a href="#contact" class="text-xs font-mono uppercase tracking-widest border border-zinc-700 px-4 py-2 hover:bg-white hover:text-black transition-colors">
+      Request Briefing
+    </a>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="top" class="bg-black text-white min-h-[92vh] flex flex-col justify-between p-8 md:p-16 relative overflow-hidden">
+
+  <!-- Subtle Tactical Grid Overlay Background -->
+  <div class="absolute inset-0 opacity-5 pointer-events-none bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:40px_40px]"></div>
+
+  <!-- Status strip -->
+  <div class="w-full flex justify-end z-10">
+    <div class="flex items-center space-x-2 text-xs font-mono text-zinc-400">
+      <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block animate-pulse"></span>
+      <span>SYSTEMS SECURE // 2026</span>
+    </div>
+  </div>
+
+  <!-- Main Hero Content -->
+  <div class="max-w-4xl my-auto z-10 space-y-8">
+    <div class="inline-flex items-center space-x-2 border border-zinc-700 bg-zinc-900/50 px-3 py-1 text-xs font-mono tracking-wider uppercase text-zinc-400">
+      <span>[ Security Operations for SMBs ]</span>
+    </div>
+
+    <h1 class="text-4xl md:text-7xl font-light tracking-tight leading-none">
+      Enterprise-grade defense.<br>
+      <span class="font-medium text-zinc-400">Built for small business execution.</span>
+    </h1>
+
+    <p class="text-zinc-400 text-lg md:text-xl max-w-xl font-light leading-relaxed">
+      We eliminate the noise and complexity of cybersecurity. Nexease delivers disciplined, high-precision risk mitigation tailored to protect your operations, reputation, and bottom line.
+    </p>
+
+    <div class="pt-4 flex flex-col sm:flex-row gap-4">
+      <a href="#contact" class="bg-white text-black px-8 py-4 text-sm font-semibold tracking-wide uppercase hover:bg-zinc-200 transition-colors text-center">
+        Request Operational Briefing
+      </a>
+      <a href="#capabilities" class="border border-zinc-700 text-white px-8 py-4 text-sm font-semibold tracking-wide uppercase hover:bg-zinc-900 transition-colors text-center">
+        Our Capabilities
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer/Status Bar -->
+  <div class="w-full z-10 flex flex-col md:flex-row justify-between items-start md:items-center text-xs font-mono text-zinc-500 border-t border-zinc-800 pt-6 gap-2">
+    <div>NEXEASE CONSULTING GROUP © ALL RIGHTS RESERVED</div>
+    <div class="flex gap-6">
+      <div>LAT: 50.88° N // LON: 4.70° E</div>
+      <div>CORE_VER: 1.0.4</div>
+    </div>
+  </div>
+
+</section>
+
+<!-- Capabilities -->
+<section id="capabilities" class="bg-black border-t border-zinc-800 py-24 px-8 md:px-16">
+  <div class="max-w-7xl mx-auto">
+    <div class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-4">[ 01 // Capabilities ]</div>
+    <h2 class="text-3xl md:text-5xl font-light max-w-2xl leading-tight">
+      First we map the city. <span class="text-zinc-400">Then we defend it.</span>
+    </h2>
+    <p class="text-zinc-400 mt-4 max-w-xl font-light">
+      No fortification holds without a survey of the ground it stands on. We chart your entire perimeter — assets, gates, blind spots — then build and man the defenses around what we find. Assess without assumption, defend without compromise, report without spin.
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-px bg-zinc-800 border border-zinc-800 mt-16">
+      <div class="bg-black p-8 hover:bg-zinc-950 transition-colors">
+        <div class="font-mono text-zinc-600 text-sm mb-6">01 // The Survey</div>
+        <h3 class="text-xl font-medium mb-3">Penetration Testing &amp; Red Teaming</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">We probe your walls the way a real attacker would — scaling, tunneling, forging credentials at the gate — to find the breach before someone else does.</p>
+      </div>
+      <div class="bg-black p-8 hover:bg-zinc-950 transition-colors">
+        <div class="font-mono text-zinc-600 text-sm mb-6">02 // The Siege Response</div>
+        <h3 class="text-xl font-medium mb-3">Incident Response &amp; Forensics</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">When the walls are breached, we contain the incursion, clear the field, and reconstruct exactly how they got in.</p>
+      </div>
+      <div class="bg-black p-8 hover:bg-zinc-950 transition-colors">
+        <div class="font-mono text-zinc-600 text-sm mb-6">03 // The Ramparts</div>
+        <h3 class="text-xl font-medium mb-3">Security Architecture &amp; Hardening</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">We design and build the fortifications themselves — zero-trust perimeters and hardened infrastructure engineered to hold under siege, not just pass inspection.</p>
+      </div>
+      <div class="bg-black p-8 hover:bg-zinc-950 transition-colors">
+        <div class="font-mono text-zinc-600 text-sm mb-6">04 // The Watch</div>
+        <h3 class="text-xl font-medium mb-3">Managed Detection &amp; Response</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">A garrison on the walls, day and night. 24/7 threat monitoring and active response from our security operations center.</p>
+      </div>
+      <div class="bg-black p-8 hover:bg-zinc-950 transition-colors">
+        <div class="font-mono text-zinc-600 text-sm mb-6">05 // The Garrison Law</div>
+        <h3 class="text-xl font-medium mb-3">Compliance &amp; Risk Audits</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">ISO 27001, NIS2, and GDPR-aligned audits that turn regulation into standing orders your business can actually operate under.</p>
+      </div>
+      <div class="bg-black p-8 hover:bg-zinc-950 transition-colors">
+        <div class="font-mono text-zinc-600 text-sm mb-6">06 // The War Council</div>
+        <h3 class="text-xl font-medium mb-3">Virtual CISO Advisory</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">Strategic security leadership seated at your table — reading the map, setting defense priorities, commanding the response.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Approach -->
+<section id="approach" class="bg-black border-t border-zinc-800 py-24 px-8 md:px-16">
+  <div class="max-w-7xl mx-auto">
+    <div class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-4">[ 02 // Approach ]</div>
+    <h2 class="text-3xl md:text-5xl font-light max-w-2xl leading-tight">
+      An operational framework, <span class="text-zinc-400">not a sales pitch.</span>
+    </h2>
+
+    <div class="mt-20 grid md:grid-cols-4 gap-10 md:gap-6 relative">
+      <div class="hidden md:block absolute top-5 left-0 right-0 h-px bg-zinc-800"></div>
+
+      <div class="relative">
+        <div class="w-10 h-10 rounded-full border border-zinc-700 bg-black flex items-center justify-center font-mono text-sm relative z-10">01</div>
+        <h3 class="mt-6 text-lg font-medium uppercase tracking-wide">Recon</h3>
+        <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Full-scope assessment of your attack surface, assets, and existing risk exposure.</p>
+      </div>
+      <div class="relative">
+        <div class="w-10 h-10 rounded-full border border-zinc-700 bg-black flex items-center justify-center font-mono text-sm relative z-10">02</div>
+        <h3 class="mt-6 text-lg font-medium uppercase tracking-wide">Fortify</h3>
+        <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Close the gaps we found. Harden systems, patch architecture, enforce controls.</p>
+      </div>
+      <div class="relative">
+        <div class="w-10 h-10 rounded-full border border-zinc-700 bg-black flex items-center justify-center font-mono text-sm relative z-10">03</div>
+        <h3 class="mt-6 text-lg font-medium uppercase tracking-wide">Deploy</h3>
+        <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Roll out monitoring, response protocols, and trained defensive measures.</p>
+      </div>
+      <div class="relative">
+        <div class="w-10 h-10 rounded-full border border-zinc-700 bg-black flex items-center justify-center font-mono text-sm relative z-10">04</div>
+        <h3 class="mt-6 text-lg font-medium uppercase tracking-wide">Sustain</h3>
+        <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Continuous oversight, threat intelligence, and iteration as the landscape shifts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="bg-black border-t border-zinc-800">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-3 divide-x-0 sm:divide-x divide-y sm:divide-y-0 divide-zinc-800">
+    <div class="p-10 text-center">
+      <div class="text-3xl md:text-4xl font-light">24/7</div>
+      <div class="text-xs font-mono uppercase tracking-widest text-zinc-500 mt-2">Active Monitoring</div>
+    </div>
+    <div class="p-10 text-center">
+      <div class="text-3xl md:text-4xl font-light text-amber-500">&lt;15min</div>
+      <div class="text-xs font-mono uppercase tracking-widest text-zinc-500 mt-2">Avg. Response Time</div>
+    </div>
+    <div class="p-10 text-center">
+      <div class="text-3xl md:text-4xl font-light">Zero</div>
+      <div class="text-xs font-mono uppercase tracking-widest text-zinc-500 mt-2">Tolerance for Compromise</div>
+    </div>
+  </div>
+</section>
+
+<!-- Mission -->
+<section id="mission" class="bg-black border-t border-zinc-800 py-24 px-8 md:px-16">
+  <div class="max-w-7xl mx-auto">
+    <div class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-4">[ 03 // Who We Are ]</div>
+    <h2 class="text-3xl md:text-5xl font-light max-w-3xl leading-tight">
+      For SMB. <span class="text-zinc-400">By SMB.</span>
+    </h2>
+    <p class="text-zinc-400 mt-6 max-w-2xl font-light leading-relaxed text-lg">
+      We understand what it takes to run a small or mid-sized business — because we've done it. Nexease builds stable, robust, long-term security postures, not trend-chasing tools you'll be replacing next year. Every system we deploy is engineered to hold under pressure, not to impress in a demo.
+    </p>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="bg-white text-black py-24 px-8 md:px-16">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16">
+    <div>
+      <div class="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-4">[ 04 // Initiate Contact ]</div>
+      <h2 class="text-3xl md:text-5xl font-light leading-tight">
+        Ready to harden<br>your position?
+      </h2>
+      <p class="text-zinc-600 mt-6 max-w-md font-light leading-relaxed">
+        Every engagement starts with a briefing, not a sales call. Tell us what you're protecting — we'll tell you where you're exposed.
+      </p>
+      <a href="mailto:business@nexease.be" class="inline-block mt-10 bg-black text-white px-8 py-4 text-sm font-semibold tracking-wide uppercase hover:bg-zinc-800 transition-colors">
+        Send Secure Inquiry
+      </a>
+    </div>
+
+    <div class="border-t border-black/20 md:border-t-0 md:border-l md:pl-16 pt-10 md:pt-0 flex flex-col justify-center gap-8">
+      <div>
+        <div class="text-xs font-mono uppercase tracking-widest text-zinc-500">Email</div>
+        <a href="mailto:business@nexease.be" class="text-lg mt-1 inline-block hover:underline">business@nexease.be</a>
+      </div>
+      <div>
+        <div class="text-xs font-mono uppercase tracking-widest text-zinc-500">Location</div>
+        <div class="text-lg mt-1">Belgium // LAT: 50.88° N, LON: 4.70° E</div>
+      </div>
+      <div>
+        <div class="text-xs font-mono uppercase tracking-widest text-zinc-500">Response Window</div>
+        <div class="text-lg mt-1">24/7 — critical incidents prioritized</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-black text-zinc-500 border-t border-zinc-800 py-8 px-8 md:px-16">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-4 text-xs font-mono uppercase tracking-widest">
+    <div>NEXEASE CONSULTING GROUP © 2026 ALL RIGHTS RESERVED</div>
+    <div class="flex gap-6">
+      <a href="#capabilities" class="hover:text-white transition-colors">Capabilities</a>
+      <a href="#approach" class="hover:text-white transition-colors">Approach</a>
+      <a href="#mission" class="hover:text-white transition-colors">Who We Are</a>
+      <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
